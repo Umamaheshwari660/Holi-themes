@@ -1,0 +1,101 @@
+<!-- ✅ React.js — Short & Simple Answers
+1. What is React?
+
+React is a JavaScript library used to build user interfaces.
+It is fast, component-based, and uses the Virtual DOM.
+
+2. What are components?
+
+Components are reusable pieces of UI.
+Example: Header, Navbar, Button.
+They are like functions that return HTML (JSX).
+
+3. What are props?
+
+Props are used to send data from parent to child.
+They are read-only (cannot be changed).
+
+4. What is state?
+
+State is data that can change inside a component.
+Example: counter value, input field data.
+
+5. Props vs State (Very simple)
+
+Props → passed from parent, cannot change
+
+State → inside component, can change using setState
+
+6. Difference between useState and useEffect
+
+useState → stores and updates data
+
+useEffect → runs side effects (API calls, timers, fetching data) after rendering
+
+7. How do you make an API call in React?
+
+Using useEffect + fetch/axios:
+
+useEffect(() => {
+  fetch(url)
+    .then(res => res.json())
+    .then(data => setData(data));
+}, []);
+
+8. What is the Virtual DOM?
+
+Virtual DOM is a lightweight copy of the real DOM.
+React updates only the changed parts, making apps faster.
+
+9. What are keys in map()?
+
+Keys are unique identifiers used when rendering lists.
+
+Example:
+
+items.map(item => <li key={item.id}>{item.name}</li>);
+
+
+Keys help React track which items changed.
+
+⭐ Extra React Basics (Quick Revision)
+Functional Components
+
+Simple JS functions returning JSX.
+
+Conditional Rendering
+
+Show content based on condition:
+
+{isLoggedIn ? <Home /> : <Login />}
+
+List Rendering
+
+Use .map() to loop:
+
+users.map(user => <p>{user.name}</p>);
+
+Form Handling
+
+Use state to control inputs:
+
+const [name, setName] = useState("");
+<input value={name} onChange={(e) => setName(e.target.value)} />
+
+React Router Basics
+
+BrowserRouter
+
+Route
+
+Link
+
+useNavigate
+
+Lifting State Up
+
+Move state to the parent component so multiple children can share it.
+
+Context API
+
+Used to avoid prop drilling and share data globally. -->

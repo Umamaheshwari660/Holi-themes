@@ -1,0 +1,92 @@
+✅ 1. What is Node.js?
+
+Node.js is a JavaScript runtime that allows you to run JavaScript outside the browser.
+It is used to build backend servers.
+
+Simple line:
+Node.js lets JavaScript run on the server.
+
+✅ 2. What is Express.js?
+
+Express.js is a web framework for Node.js.
+It helps create APIs and backend applications easily.
+
+Simple line:
+Express makes server creation faster and easier.
+
+✅ 3. What is Middleware?
+
+Middleware is a function that runs between the request and response in Express.
+
+Example: logging, authentication, validation.
+
+Simple line:
+Middleware processes the request before sending the response.
+
+✅ 4. How do you create a simple REST API?
+
+Step-by-step:
+
+const express = require('express');
+const app = express();
+app.get('/hello', (req, res) => res.send("Hello"));
+app.listen(3000);
+
+
+Simple line:
+Create app → define routes → start server.
+
+✅ 5. Explain CRUD
+
+CRUD means Create, Read, Update, Delete
+It represents basic actions on data.
+
+Create → POST
+
+Read → GET
+
+Update → PUT
+
+Delete → DELETE
+
+✅ 6. What is CORS?
+
+CORS = Cross-Origin Resource Sharing
+It allows frontend (React) to access backend (Node) running on a different domain/port.
+
+Simple line:
+CORS allows communication between different origins (example: React → Node).
+
+⭐ Extra Backend Basics
+REST API Basics
+
+REST API uses HTTP methods like GET, POST, PUT, DELETE to communicate with server.
+
+HTTP Methods
+
+GET → Get data
+
+POST → Send/insert data
+
+PUT → Update data
+
+DELETE → Remove data
+
+Routing in Express
+
+Example:
+
+app.get('/users', ...)
+app.post('/login', ...)
+
+JSON Handling
+
+To read JSON data in requests:
+
+app.use(express.json());
+
+Basic CRUD Example
+app.post('/users', create)
+app.get('/users', read)
+app.put('/users/:id', update)
+app.delete('/users/:id', remove)

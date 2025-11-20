@@ -1,0 +1,147 @@
+✅ JavaScript Basics – Simple Explanations
+1. let / var / const
+
+var – function-scoped, can be re-declared.
+
+let – block-scoped, cannot be re-declared, but can be updated.
+
+const – block-scoped, cannot be updated or re-declared.
+
+2. Functions
+
+A function is a block of code that performs a task.
+
+3. Arrow Functions
+
+A shorter way to write functions.
+Example:
+
+const add = (a, b) => a + b;
+
+4. Arrays
+
+A list of values.
+Example:
+
+let numbers = [1, 2, 3];
+
+5. Objects
+
+Data in key–value pairs.
+Example:
+
+let user = { name: "Uma", age: 20 };
+
+6. map()
+
+Used to transform each item in array.
+
+arr.map(x => x * 2);
+
+7. filter()
+
+Used to remove unwanted values.
+
+arr.filter(x => x > 5);
+
+8. reduce()
+
+Used to get a single output (like sum).
+
+arr.reduce((a,b) => a+b, 0);
+
+9. Promises
+
+Used to handle asynchronous tasks.
+3 states: pending, fulfilled, rejected.
+
+10. async/await
+
+Cleaner way to write asynchronous code.
+Example:
+
+async function getData() {
+  let data = await fetch(url);
+}
+
+✅ Expected Interview Questions – Simple Answers
+1. What are semantic tags?
+
+Semantic tags give meaning to the webpage.
+Examples: <header>, <footer>, <nav>, <section>, <article>.
+They improve SEO, accessibility, and structure.
+
+2. Difference between let, var, const
+
+var – function scoped, can re-declare.
+
+let – block scoped, cannot re-declare.
+
+const – block scoped, cannot update or re-declare.
+
+3. What is hoisting?
+
+Hoisting means JavaScript moves declarations to the top before execution.
+
+var is hoisted with default value undefined.
+
+let and const are hoisted but stay in Temporal Dead Zone until line reached.
+
+4. What is an arrow function?
+
+A short way of writing functions.
+
+No function keyword
+
+No own this
+Example:
+
+const greet = () => "Hello";
+
+5. What is callback / promise / async-await?
+Callback
+
+A function given to another function.
+Example:
+
+setTimeout(() => console.log("Done"), 1000);
+
+Promise
+
+Handles async tasks with .then() and .catch().
+Example:
+
+fetch(url)
+  .then(response => response.json());
+
+Async/Await
+
+Cleaner version of promises.
+Example:
+
+const data = await fetch(url);
+
+6. What is Flexbox? (Simple)
+
+Flexbox is a CSS layout method used to align, center, and space items easily.
+Common properties:
+
+display: flex
+
+justify-content
+
+align-items
+
+flex-direction
+
+7. How do you make a website responsive?
+
+Use media queries
+
+Use flexbox / grid
+
+Use percentage or rem instead of px
+
+Use responsive images
+
+Use mobile-first design

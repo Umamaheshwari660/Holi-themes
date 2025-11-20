@@ -1,0 +1,97 @@
+Next.js — Simple Answers (Freshers Friendly)
+✅ 1. What is Next.js?
+
+Next.js is a React framework that supports server-side rendering (SSR), routing, and API routes out of the box.
+
+Simple line:
+Next.js = React + routing + SSR + fast performance.
+
+⭐ 2. Pages vs Components
+
+Pages → stored inside /pages folder → automatically become routes.
+Example: pages/about.js → /about
+
+Components → reusable UI parts stored in /components.
+
+Simple line:
+Pages = screens
+Components = reusable UI pieces
+
+⭐ 3. Routing in Next.js
+
+Next.js uses file-based routing.
+A file inside /pages becomes a route.
+
+Example:
+pages/contact.js → /contact
+
+⭐ 4. SSR vs CSR
+SSR (Server-Side Rendering)
+
+Page is rendered on the server before sending to browser
+
+Faster for SEO
+
+Better performance
+
+CSR (Client-Side Rendering)
+
+React renders everything in the browser
+
+Slower initial load
+
+Simple line:
+SSR = server renders first
+CSR = browser renders first
+
+⭐ 5. API Routes
+
+Next.js allows backend APIs using the /pages/api folder.
+
+Example:
+pages/api/hello.js → /api/hello
+
+⭐ 6. How Next.js is Faster?
+
+Because it supports:
+
+Server-side rendering (SSR)
+
+Image optimization
+
+Automatic code splitting
+
+Static site generation (SSG)
+
+Simple line:
+Next.js loads only what is needed → faster.
+
+🟢 Expected Interview Questions — Simple Answers
+❓ 1. What is Next.js?
+
+Next.js is a React framework that provides SSR, routing, and API routes for building fast web apps.
+
+❓ 2. What is SSR?
+
+SSR (Server-Side Rendering) means the page is generated on the server before sending to the browser.
+
+❓ 3. Difference between React & Next.js
+React	Next.js
+Library	Framework
+CSR by default	SSR + CSR + SSG
+No routing built-in	File-based routing
+No API backend	Built-in API routes
+
+Simple line:
+React builds UI; Next.js adds routing + SSR + backend.
+
+❓ 4. How to create an API route in Next.js?
+
+Create a file inside /pages/api.
+
+Example:
+pages/api/hello.js
+
+export default function handler(req, res) {
+  res.status(200).json({ message: "Hello API" });
+}
